@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://YOUR-PORTFOLIO-URL">
+  <a href="https://maneesh-portfolio-mauve.vercel.app/">
     <img src="https://img.shields.io/badge/%F0%9F%9A%80%20View%20My%20Full%20Portfolio-1F6FEB?style=for-the-badge&labelColor=8957E5" alt="Portfolio" />
   </a>
 </p>
